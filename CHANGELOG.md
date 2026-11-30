@@ -107,7 +107,7 @@ For a full diff see [`v1.0.0...v1.0.1`][v1.0.0...v1.0.1].
 
 For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 
-[v1.0.0]: https://github.com/teapot-php/status-code/releases/tag/v1.0.-
+[v1.0.0]: https://github.com/teapot-php/status-code/releases/tag/v1.0.0
 [v1.0.1]: https://github.com/teapot-php/status-code/releases/tag/v1.0.1
 [v1.0.2]: https://github.com/teapot-php/status-code/releases/tag/v1.0.2
 [v1.1.0]: https://github.com/teapot-php/status-code/releases/tag/v1.1.0
@@ -131,7 +131,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [2.0.0...2.0.1]: https://github.com/teapot-php/status-code/compare/2.0.0...2.0.1
 [2.0.1...2.1.0]: https://github.com/teapot-php/status-code/compare/2.0.1...2.1.0
 [2.1.0...2.2.0]: https://github.com/teapot-php/status-code/compare/2.1.0...2.2.0
-[2.2.0...2.3.0]: https://github.com/teapot-php/status-code/compare/2.3.0...main
+[2.2.0...2.3.0]: https://github.com/teapot-php/status-code/compare/2.2.0...2.3.0
 [2.3.0...2.4.0]: https://github.com/teapot-php/status-code/compare/2.3.0...2.4.0
 [2.4.0...2.5.0]: https://github.com/teapot-php/status-code/compare/2.4.0...2.5.0
 [2.5.0...main]: https://github.com/teapot-php/status-code/compare/2.5.0...main
@@ -150,6 +150,8 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#64]: https://github.com/teapot-php/status-code/pull/64
 [#90]: https://github.com/teapot-php/status-code/pull/90
 [#114]: https://github.com/teapot-php/status-code/pull/114
+[#159]: https://github.com/teapot-php/status-code/pull/159
+[#250]: https://github.com/teapot-php/status-code/pull/250
 [#283]: https://github.com/teapot-php/status-code/pull/283
 
 [@holtkamp]: https://github.com/holtkamp
