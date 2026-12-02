@@ -3,6 +3,8 @@
 [![Integrate](https://github.com/teapot-php/status-code/actions/workflows/integrate.yaml/badge.svg)](https://github.com/teapot-php/status-code/actions/workflows/integrate.yaml)
 [![latest_stable_version_img]][latest_stable_version]
 [![latest_unstable_version_img]][latest_unstable_version]
+[![Total Downloads](https://poser.pugx.org/teapot/status-code/downloads)](https://packagist.org/packages/teapot/status-code)
+[![Monthly Downloads](https://poser.pugx.org/teapot/status-code/d/monthly)](https://packagist.org/packages/teapot/status-code)
 [![license_img]][license]
 [![twitter_img]][twitter]
 
