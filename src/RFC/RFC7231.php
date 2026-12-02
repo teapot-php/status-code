@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7231 extends IETF, ProposedStandard
+interface RFC7231 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The 100 (Continue) status code indicates that the initial part of a request

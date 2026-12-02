@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  * @see https://datatracker.ietf.org/doc/html/rfc9110
  */
-interface RFC9110 extends IETF, InternetStandard
+interface RFC9110 extends
+    IETF,
+    InternetStandard
 {
     /**
      * The 413 (Content Too Large) status code indicates that the server is

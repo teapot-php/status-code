@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7234 extends IETF, ProposedStandard
+interface RFC7234 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * A cache SHOULD generate this whenever the sent response is stale.

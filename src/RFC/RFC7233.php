@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7233 extends IETF, ProposedStandard
+interface RFC7233 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The 206 (Partial Content) status code indicates that the server is

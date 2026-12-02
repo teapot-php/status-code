@@ -48,6 +48,10 @@ use Teapot\StatusCode\RFC\RFC5842;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface WebDAV extends RFC2518, RFC3648, RFC4918, RFC5842
+interface WebDAV extends
+    RFC2518,
+    RFC3648,
+    RFC4918,
+    RFC5842
 {
 }

@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC5842 extends Experimental, IETF
+interface RFC5842 extends
+    Experimental,
+    IETF
 {
     /**
      * The members of a DAV binding have already been enumerated in a previous
