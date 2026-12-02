@@ -25,6 +25,7 @@
 
 namespace Teapot\StatusCode;
 
+use Teapot\StatusCode\RFC\RFC6585;
 use Teapot\StatusCode\RFC\RFC7168;
 use Teapot\StatusCode\RFC\RFC7231;
 use Teapot\StatusCode\RFC\RFC7232;
@@ -56,6 +57,7 @@ use Teapot\StatusCode\RFC\RFC7725;
  * @see http://lists.w3.org/Archives/Public/public-web-perf/2013Apr/att-0007/WebRequestStatusCodes4.html
  */
 interface Http extends
+    RFC6585,
     RFC7168,
     RFC7231,
     RFC7232,
