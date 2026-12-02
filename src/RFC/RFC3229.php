@@ -23,6 +23,7 @@ declare(strict_types=1);
  *
  * @see https://github.com/teapot-php/status-code
  */
+
 namespace Teapot\StatusCode\RFC;
 
 /**
@@ -45,8 +46,8 @@ namespace Teapot\StatusCode\RFC;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC3229 extends
-    Stream\Legacy,
-    Status\ProposedStandard
+    Status\ProposedStandard,
+    Stream\Legacy
 {
     /**
      * The server has fulfilled a GET request for the resource, and the

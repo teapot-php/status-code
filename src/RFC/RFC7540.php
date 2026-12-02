@@ -23,6 +23,7 @@ declare(strict_types=1);
  *
  * @see https://github.com/teapot-php/status-code
  */
+
 namespace Teapot\StatusCode\RFC;
 
 /**
@@ -47,8 +48,8 @@ namespace Teapot\StatusCode\RFC;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC7540 extends
-    Stream\IETF,
-    Status\ProposedStandard
+    Status\ProposedStandard,
+    Stream\IETF
 {
     /**
      * The 421 (Misdirected Request) status code indicates that the request was

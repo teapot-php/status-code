@@ -23,6 +23,7 @@ declare(strict_types=1);
  *
  * @see https://github.com/teapot-php/status-code
  */
+
 namespace Teapot\StatusCode\RFC;
 
 /**
@@ -45,8 +46,8 @@ namespace Teapot\StatusCode\RFC;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC7233 extends
-    Stream\IETF,
-    Status\ProposedStandard
+    Status\ProposedStandard,
+    Stream\IETF
 {
     /**
      * The 206 (Partial Content) status code indicates that the server is

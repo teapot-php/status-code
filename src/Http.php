@@ -24,6 +24,7 @@ declare(strict_types=1);
  * @see https://github.com/teapot-php/status-code
  * @see http://lists.w3.org/Archives/Public/public-web-perf/2013Apr/att-0007/WebRequestStatusCodes4.html
  */
+
 namespace Teapot\StatusCode;
 
 /**
