@@ -35,6 +35,7 @@ use Teapot\StatusCode\RFC\RFC7235;
 use Teapot\StatusCode\RFC\RFC7538;
 use Teapot\StatusCode\RFC\RFC7540;
 use Teapot\StatusCode\RFC\RFC7725;
+use Teapot\StatusCode\RFC\RFC9110;
 
 /**
  * Interface representing standard and extended HTTP status codes. These codes
@@ -66,6 +67,7 @@ interface Http extends
     RFC7235,
     RFC7538,
     RFC7540,
-    RFC7725
+    RFC7725,
+    RFC9110
 {
 }
