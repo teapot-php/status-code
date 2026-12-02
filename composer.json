@@ -34,6 +34,11 @@
       "Teapot\\StatusCode\\": "src"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "Teapot\\StatusCode\\Test\\": "test/"
+    }
+  },
   "archive": {
     "exclude": [
       "/*, !/src"

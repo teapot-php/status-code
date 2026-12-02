@@ -56,6 +56,18 @@ to regenerate the baseline in [`../phpstan-baseline.neon`](../phpstan-baseline.n
 
 :exclamation: Ideally, the baseline should shrink over time.
 
+## Tests
+
+We use [`phpunit/phpunit`](https://github.com/sebastianbergmann/phpunit) to drive the development.
+
+Run
+
+```sh
+make tests
+```
+
+to run all the tests.
+
 ## Extra lazy?
 
 Run
@@ -64,7 +76,7 @@ Run
 make
 ```
 
-to automatically refactor code, enforce coding standards, and run a static code analysis!
+to automatically refactor code, enforce coding standards, run a static code analysis, and run tests!
 
 
 ## Help
