@@ -8,6 +8,7 @@ parameters:
 
 	paths:
 		- src/
+		- test/
 		- .php-cs-fixer.php
 		- rector.php
 
