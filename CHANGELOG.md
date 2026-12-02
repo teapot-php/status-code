@@ -6,7 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
-For a full diff see [`2.5.0...main`][2.5.0...main].
+For a full diff see [`2.6.0...main`][2.6.0...main].
+
+## [`2.6.0`][2.6.0]
+
+For a full diff see [`2.5.0...2.6.0`][2.5.0...2.6.0].
 
 ### Added
 
@@ -14,9 +18,9 @@ For a full diff see [`2.5.0...main`][2.5.0...main].
 - Added `RFC\RFC9110` with the constants `CONTENT_TOO_LARGE` (`413`) and `UNPROCESSABLE_CONTENT` (`422`), which `Http` now extends; on PHP < 8.1, classes implementing `Http` or `All` can no longer declare constants with these names themselves ([#286]), by [@localheinz]
 - Added a PHP version support policy to `README.md` ([#302]), by [@localheinz]
 - Added installation instructions to `README.md` ([#303]), by [@localheinz]
+- Added usage instructions to `README.md` ([#304]), by [@localheinz]
 - Added a general support policy to `README.md` ([#305]), by [@localheinz]
 - Added a security policy ([#306]), by [@localheinz]
-- Added usage instructions to `README.md` ([#304]), by [@localheinz]
 - Added `ReasonPhrase::forStatusCode()`, which returns the reason phrase of a status code registered in the IANA HTTP Status Code Registry and throws `UnknownStatusCode` for any other status code ([#309]), by [@localheinz]
 
 ### Changed
@@ -131,6 +135,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [2.3.0]: https://github.com/teapot-php/status-code/releases/tag/2.3.0
 [2.4.0]: https://github.com/teapot-php/status-code/releases/tag/2.4.0
 [2.5.0]: https://github.com/teapot-php/status-code/releases/tag/2.5.0
+[2.6.0]: https://github.com/teapot-php/status-code/releases/tag/2.6.0
 
 [1091250...v1.0.0]: https://github.com/teapot-php/status-code/compare/1091250...v1.0.0
 [v1.0.0...v1.0.1]: https://github.com/teapot-php/status-code/compare/v1.0.0...v1.0.1
@@ -145,7 +150,8 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [2.2.0...2.3.0]: https://github.com/teapot-php/status-code/compare/2.2.0...2.3.0
 [2.3.0...2.4.0]: https://github.com/teapot-php/status-code/compare/2.3.0...2.4.0
 [2.4.0...2.5.0]: https://github.com/teapot-php/status-code/compare/2.4.0...2.5.0
-[2.5.0...main]: https://github.com/teapot-php/status-code/compare/2.5.0...main
+[2.5.0...2.6.0]: https://github.com/teapot-php/status-code/compare/2.5.0...2.6.0
+[2.6.0...main]: https://github.com/teapot-php/status-code/compare/2.6.0...main
 
 [#24]: https://github.com/teapot-php/status-code/pull/24
 [#25]: https://github.com/teapot-php/status-code/pull/25
