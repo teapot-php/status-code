@@ -36,6 +36,10 @@ Please have a look at [`CHANGELOG.md`](CHANGELOG.md).
 
 Please have a look at [`CONTRIBUTING.md`](.github/CONTRIBUTING.md).
 
+## General Support Policy
+
+The maintainers of this project provide limited support.
+
 ## PHP Version Support Policy
 
 This project currently supports the following PHP versions:

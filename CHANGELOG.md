@@ -14,6 +14,7 @@ For a full diff see [`2.5.0...main`][2.5.0...main].
 - Added `RFC\RFC9110` with the constants `CONTENT_TOO_LARGE` (`413`) and `UNPROCESSABLE_CONTENT` (`422`), and extended it in `Http` ([#286]), by [@localheinz]
 - Added a PHP version support policy to `README.md` ([#302]), by [@localheinz]
 - Added installation instructions to `README.md` ([#303]), by [@localheinz]
+- Added a general support policy to `README.md` ([#305]), by [@localheinz]
 
 ### Changed
 
@@ -164,6 +165,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#286]: https://github.com/teapot-php/status-code/pull/286
 [#302]: https://github.com/teapot-php/status-code/pull/302
 [#303]: https://github.com/teapot-php/status-code/pull/303
+[#305]: https://github.com/teapot-php/status-code/pull/305
 
 [@holtkamp]: https://github.com/holtkamp
 [@jtheuerkauf]: https://github.com/jtheuerkauf
