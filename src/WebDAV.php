@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for WebDAV. These codes are
  * represented as an interface so that developers may implement it and then use
@@ -21,13 +23,7 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode;
-
-use Teapot\StatusCode\RFC\RFC2518;
-use Teapot\StatusCode\RFC\RFC3648;
-use Teapot\StatusCode\RFC\RFC4918;
-use Teapot\StatusCode\RFC\RFC5842;
 
 /**
  * Interface representing extended HTTP status codes for WebDAV. These codes are
@@ -49,9 +45,9 @@ use Teapot\StatusCode\RFC\RFC5842;
  * @see https://github.com/teapot-php/status-code
  */
 interface WebDAV extends
-    RFC2518,
-    RFC3648,
-    RFC4918,
-    RFC5842
+    RFC\RFC2518,
+    RFC\RFC3648,
+    RFC\RFC4918,
+    RFC\RFC5842
 {
 }

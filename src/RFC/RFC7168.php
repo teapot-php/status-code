@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RFC7168. These codes
  * are represented as an interface so that developers may implement it and then
@@ -21,11 +23,7 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode\RFC;
-
-use Teapot\StatusCode\RFC\Status\Informational;
-use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for RFC7168. These codes
@@ -47,8 +45,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC7168 extends
-    IETF,
-    Informational
+    Stream\IETF,
+    Status\Informational
 {
     /**
      * A BREW request to the "/" URI, as defined in Section 2.1.1, will

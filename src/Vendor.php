@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing vendor-specific HTTP status codes. These codes are
  * represented as an interface so that developers may implement it and then
@@ -21,14 +23,7 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode;
-
-use Teapot\StatusCode\Vendor\Apache;
-use Teapot\StatusCode\Vendor\CloudFlare;
-use Teapot\StatusCode\Vendor\Microsoft;
-use Teapot\StatusCode\Vendor\Nginx;
-use Teapot\StatusCode\Vendor\Twitter;
 
 /**
  * Interface representing vendor-specific HTTP status codes. These codes are
@@ -52,10 +47,10 @@ use Teapot\StatusCode\Vendor\Twitter;
  * @see https://github.com/teapot-php/status-code
  */
 interface Vendor extends
-    Apache,
-    CloudFlare,
-    Microsoft,
-    Nginx,
-    Twitter
+    Vendor\Apache,
+    Vendor\CloudFlare,
+    Vendor\Microsoft,
+    Vendor\Nginx,
+    Vendor\Twitter
 {
 }

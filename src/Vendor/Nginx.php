@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for Nginx. These codes are
  * represented as an interface so that developers may implement it and then use
@@ -21,7 +23,6 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode\Vendor;
 
 /**

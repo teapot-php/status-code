@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing HTTP status codes for RFC9110 that RFC9110 renamed
  * from their names in earlier RFCs. These codes are represented as an
@@ -20,11 +22,7 @@
  * @see https://github.com/teapot-php/status-code
  * @see https://datatracker.ietf.org/doc/html/rfc9110
  */
-
 namespace Teapot\StatusCode\RFC;
-
-use Teapot\StatusCode\RFC\Status\InternetStandard;
-use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing HTTP status codes for RFC9110 that RFC9110 renamed
@@ -47,8 +45,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://datatracker.ietf.org/doc/html/rfc9110
  */
 interface RFC9110 extends
-    IETF,
-    InternetStandard
+    Stream\IETF,
+    Status\InternetStandard
 {
     /**
      * The 413 (Content Too Large) status code indicates that the server is

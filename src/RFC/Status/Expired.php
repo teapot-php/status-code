@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing the RFC status of a given RFC.
  *
@@ -15,7 +17,6 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode\RFC\Status;
 
 /**

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RFC2616. These codes
  * are represented as an interface so that developers may implement it and then
@@ -21,11 +23,7 @@
  *
  * @see https://github.com/teapot-php/status-code
  */
-
 namespace Teapot\StatusCode\RFC;
-
-use Teapot\StatusCode\RFC\Status\DraftStandard;
-use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for RFC2616. These codes
@@ -47,8 +45,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC2616 extends
-    DraftStandard,
-    IETF
+    Status\DraftStandard,
+    Stream\IETF
 {
     /**
      * This means that the server has received the request headers, and that
