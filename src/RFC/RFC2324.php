@@ -24,8 +24,8 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Informational as InformationalStatus;
-use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
+use Teapot\StatusCode\RFC\Status\Informational;
+use Teapot\StatusCode\RFC\Stream\Legacy;
 
 /**
  * Interface representing extended HTTP status codes for RFC2324. These codes
@@ -46,7 +46,7 @@ use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2324 extends InformationalStatus, LegacyStream
+interface RFC2324 extends Informational, Legacy
 {
     /**
      * The HTCPCP server is a teapot; the resulting entity may be short and

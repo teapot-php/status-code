@@ -25,15 +25,15 @@
 
 namespace Teapot\StatusCode;
 
-use Teapot\StatusCode\RFC\RFC7168 as HTCPCPTea;
-use Teapot\StatusCode\RFC\RFC7231 as SemanticsAndContent;
-use Teapot\StatusCode\RFC\RFC7232 as ConditionalRequests;
-use Teapot\StatusCode\RFC\RFC7233 as RangeRequests;
-use Teapot\StatusCode\RFC\RFC7234 as Caching;
-use Teapot\StatusCode\RFC\RFC7235 as Authentication;
-use Teapot\StatusCode\RFC\RFC7538 as PermanentRedirect;
-use Teapot\StatusCode\RFC\RFC7540 as HTTP2;
-use Teapot\StatusCode\RFC\RFC7725 as LegalObstacles;
+use Teapot\StatusCode\RFC\RFC7168;
+use Teapot\StatusCode\RFC\RFC7231;
+use Teapot\StatusCode\RFC\RFC7232;
+use Teapot\StatusCode\RFC\RFC7233;
+use Teapot\StatusCode\RFC\RFC7234;
+use Teapot\StatusCode\RFC\RFC7235;
+use Teapot\StatusCode\RFC\RFC7538;
+use Teapot\StatusCode\RFC\RFC7540;
+use Teapot\StatusCode\RFC\RFC7725;
 
 /**
  * Interface representing standard and extended HTTP status codes. These codes
@@ -56,14 +56,14 @@ use Teapot\StatusCode\RFC\RFC7725 as LegalObstacles;
  * @see http://lists.w3.org/Archives/Public/public-web-perf/2013Apr/att-0007/WebRequestStatusCodes4.html
  */
 interface Http extends
-    Authentication,
-    Caching,
-    ConditionalRequests,
-    HTCPCPTea,
-    HTTP2,
-    LegalObstacles,
-    PermanentRedirect,
-    RangeRequests,
-    SemanticsAndContent
+    RFC7168,
+    RFC7231,
+    RFC7232,
+    RFC7233,
+    RFC7234,
+    RFC7235,
+    RFC7538,
+    RFC7540,
+    RFC7725
 {
 }

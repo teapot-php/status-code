@@ -24,8 +24,8 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Experimental as ExperimentalStatus;
-use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
+use Teapot\StatusCode\RFC\Status\Experimental;
+use Teapot\StatusCode\RFC\Stream\Legacy;
 
 /**
  * Interface representing extended HTTP status codes for RFC2774. These codes
@@ -46,7 +46,7 @@ use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2774 extends ExperimentalStatus, LegacyStream
+interface RFC2774 extends Experimental, Legacy
 {
     /**
      * The policy for accessing the resource has not been met in the

@@ -26,7 +26,7 @@
 namespace Teapot\StatusCode\RFC;
 
 use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
+use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for RFC7725. These codes
@@ -48,7 +48,7 @@ use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7725 extends IETFStream, ProposedStandard
+interface RFC7725 extends IETF, ProposedStandard
 {
     /**
      * This status code indicates that the server is subject to legal

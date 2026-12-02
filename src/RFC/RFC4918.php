@@ -25,7 +25,7 @@
 namespace Teapot\StatusCode\RFC;
 
 use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
+use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for RFC4918. These codes
@@ -46,7 +46,7 @@ use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC4918 extends IETFStream, ProposedStandard
+interface RFC4918 extends IETF, ProposedStandard
 {
     /**
      * The message body that follows is an XML message and can contain a

@@ -25,9 +25,9 @@
 namespace Teapot\StatusCode;
 
 use Teapot\StatusCode\RFC\PEP;
-use Teapot\StatusCode\RFC\RFC2295 as ContentNegotiation;
-use Teapot\StatusCode\RFC\RFC2326 as Rtsp;
-use Teapot\StatusCode\RFC\RFC3229 as HttpDeltas;
+use Teapot\StatusCode\RFC\RFC2295;
+use Teapot\StatusCode\RFC\RFC2326;
+use Teapot\StatusCode\RFC\RFC3229;
 
 /**
  * Interface representing extended HTTP status codes for Web servers. These
@@ -49,11 +49,11 @@ use Teapot\StatusCode\RFC\RFC3229 as HttpDeltas;
  * @see https://github.com/teapot-php/status-code
  */
 interface All extends
-    ContentNegotiation,
     Http,
-    HttpDeltas,
     PEP,
-    Rtsp,
+    RFC2295,
+    RFC2326,
+    RFC3229,
     Vendor,
     WebDAV
 {
