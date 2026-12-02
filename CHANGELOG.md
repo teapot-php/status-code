@@ -16,6 +16,7 @@ For a full diff see [`2.5.0...main`][2.5.0...main].
 - Added installation instructions to `README.md` ([#303]), by [@localheinz]
 - Added a general support policy to `README.md` ([#305]), by [@localheinz]
 - Added a security policy ([#306]), by [@localheinz]
+- Added usage instructions to `README.md` ([#304]), by [@localheinz]
 
 ### Changed
 
@@ -166,6 +167,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#286]: https://github.com/teapot-php/status-code/pull/286
 [#302]: https://github.com/teapot-php/status-code/pull/302
 [#303]: https://github.com/teapot-php/status-code/pull/303
+[#304]: https://github.com/teapot-php/status-code/pull/304
 [#305]: https://github.com/teapot-php/status-code/pull/305
 [#306]: https://github.com/teapot-php/status-code/pull/306
 

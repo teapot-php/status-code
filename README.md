@@ -28,6 +28,28 @@ Run
 composer require teapot/status-code
 ```
 
+## Usage
+
+This project provides interfaces with constants for HTTP status codes. Reference a constant instead of a number:
+
+```php
+<?php
+
+use Teapot\StatusCode;
+
+if (StatusCode\Http::NOT_FOUND === $response->getStatusCode()) {
+    // ...
+}
+```
+
+Pick the interface that covers the status codes you need:
+
+- `Teapot\StatusCode\Http` for the status codes of the HTTP standards
+- `Teapot\StatusCode\WebDAV` for the status codes of WebDAV
+- `Teapot\StatusCode\Vendor` for vendor-specific status codes, for example from Apache, Cloudflare, Microsoft, nginx, and Twitter
+- `Teapot\StatusCode\All` for all of the above
+- `Teapot\StatusCode\RFC\RFC9110` and the other interfaces in `Teapot\StatusCode\RFC` for the status codes of a single RFC
+
 ## Changelog
 
 Please have a look at [`CHANGELOG.md`](CHANGELOG.md).
