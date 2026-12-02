@@ -1,5 +1,5 @@
 .PHONY: it
-it: refactoring coding-standards static-code-analysis ## Runs the refactoring, coding-standards, and static-code-analysis targets
+it: refactoring coding-standards static-code-analysis tests ## Runs the refactoring, coding-standards, static-code-analysis, and tests targets
 
 .PHONY: coding-standards
 coding-standards: vendor ## Normalizes composer.json with ergebnis/composer-normalize and fixes code style issues with friendsofphp/php-cs-fixer
@@ -23,6 +23,10 @@ static-code-analysis: vendor ## Runs a static code analysis with phpstan/phpstan
 static-code-analysis-baseline: vendor ## Generates a baseline for static code analysis with phpstan/phpstan
 	vendor/bin/phpstan clear-result-cache --configuration=phpstan.neon
 	vendor/bin/phpstan --allow-empty-baseline --configuration=phpstan.neon --generate-baseline=phpstan-baseline.neon --memory-limit=-1
+
+.PHONY: tests
+tests: vendor ## Runs unit tests with phpunit/phpunit
+	vendor/bin/phpunit --configuration=test/Unit/phpunit.xml
 
 vendor: composer.json composer.lock
 	composer validate --strict
