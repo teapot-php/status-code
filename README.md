@@ -50,6 +50,20 @@ Pick the interface that covers the status codes you need:
 - `Teapot\StatusCode\All` for all of the above
 - `Teapot\StatusCode\RFC\RFC9110` and the other interfaces in `Teapot\StatusCode\RFC` for the status codes of a single RFC
 
+### `ReasonPhrase`
+
+Use `ReasonPhrase::forStatusCode()` to look up the reason phrase of a status code registered in the [IANA HTTP Status Code Registry](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml):
+
+```php
+<?php
+
+use Teapot\StatusCode;
+
+echo StatusCode\ReasonPhrase::forStatusCode(StatusCode\Http::NOT_FOUND); // Not Found
+```
+
+For a status code that does not have a reason phrase in the registry, `ReasonPhrase::forStatusCode()` throws `Teapot\StatusCode\UnknownStatusCode`.
+
 ## Changelog
 
 Please have a look at [`CHANGELOG.md`](CHANGELOG.md).

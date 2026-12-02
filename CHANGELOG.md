@@ -17,6 +17,7 @@ For a full diff see [`2.5.0...main`][2.5.0...main].
 - Added a general support policy to `README.md` ([#305]), by [@localheinz]
 - Added a security policy ([#306]), by [@localheinz]
 - Added usage instructions to `README.md` ([#304]), by [@localheinz]
+- Added `ReasonPhrase::forStatusCode()`, which returns the reason phrase of a status code registered in the IANA HTTP Status Code Registry and throws `UnknownStatusCode` for any other status code ([#309]), by [@localheinz]
 
 ### Changed
 
@@ -170,6 +171,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#304]: https://github.com/teapot-php/status-code/pull/304
 [#305]: https://github.com/teapot-php/status-code/pull/305
 [#306]: https://github.com/teapot-php/status-code/pull/306
+[#309]: https://github.com/teapot-php/status-code/pull/309
 
 [@holtkamp]: https://github.com/holtkamp
 [@jtheuerkauf]: https://github.com/jtheuerkauf
