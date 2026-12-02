@@ -56,3 +56,7 @@ This project currently supports the following PHP versions:
 The maintainers of this project _may_ allow installation on a PHP version as soon as they become aware of it, but do not support it before its initial release.
 
 The maintainers of this project add support for a PHP version following its initial release and _may_ drop support for a PHP version when it has reached its [end of life](https://www.php.net/supported-versions.php).
+
+## Security Policy
+
+This project has a [security policy](.github/SECURITY.md).
