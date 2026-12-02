@@ -25,7 +25,7 @@
 namespace Teapot\StatusCode\RFC;
 
 use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
+use Teapot\StatusCode\RFC\Stream\Legacy;
 
 /**
  * Interface representing extended HTTP status codes for RFC3229. These codes
@@ -46,7 +46,7 @@ use Teapot\StatusCode\RFC\Stream\Legacy as LegacyStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC3229 extends LegacyStream, ProposedStandard
+interface RFC3229 extends Legacy, ProposedStandard
 {
     /**
      * The server has fulfilled a GET request for the resource, and the

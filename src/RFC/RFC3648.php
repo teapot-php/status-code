@@ -25,7 +25,7 @@
 namespace Teapot\StatusCode\RFC;
 
 use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
+use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for RFC3648. These codes
@@ -46,7 +46,7 @@ use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC3648 extends IETFStream, ProposedStandard
+interface RFC3648 extends IETF, ProposedStandard
 {
     /**
      * Unordered Collection (Internet draft).

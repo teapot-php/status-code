@@ -25,8 +25,8 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Expired as ExpiredStatus;
-use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
+use Teapot\StatusCode\RFC\Status\Expired;
+use Teapot\StatusCode\RFC\Stream\IETF;
 
 /**
  * Interface representing extended HTTP status codes for PEP
@@ -48,7 +48,7 @@ use Teapot\StatusCode\RFC\Stream\IETF as IETFStream;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface PEP extends ExpiredStatus, IETFStream
+interface PEP extends Expired, IETF
 {
     /**
      * The policy for accessing the resource has not been met in the request.

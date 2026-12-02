@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`2.5.0...main`][2.5.0...main].
 
+### Added
+
+- `Http` now extends `RFC\RFC6585`, so `Http` and `All` expose the status codes `428`, `429`, `431`, and `511`; on PHP < 8.1, classes implementing `Http` or `All` can no longer declare constants with these names themselves ([#285]), by [@localheinz]
+
 ### Changed
 
 - Added support for PHP 8.6 ([#283]), by [@localheinz]
@@ -153,6 +157,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#159]: https://github.com/teapot-php/status-code/pull/159
 [#250]: https://github.com/teapot-php/status-code/pull/250
 [#283]: https://github.com/teapot-php/status-code/pull/283
+[#285]: https://github.com/teapot-php/status-code/pull/285
 
 [@holtkamp]: https://github.com/holtkamp
 [@jtheuerkauf]: https://github.com/jtheuerkauf
