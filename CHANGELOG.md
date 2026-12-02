@@ -13,6 +13,7 @@ For a full diff see [`2.5.0...main`][2.5.0...main].
 - `Http` now extends `RFC\RFC6585`, so `Http` and `All` expose the status codes `428`, `429`, `431`, and `511`; on PHP < 8.1, classes implementing `Http` or `All` can no longer declare constants with these names themselves ([#285]), by [@localheinz]
 - Added `RFC\RFC9110` with the constants `CONTENT_TOO_LARGE` (`413`) and `UNPROCESSABLE_CONTENT` (`422`), and extended it in `Http` ([#286]), by [@localheinz]
 - Added a PHP version support policy to `README.md` ([#302]), by [@localheinz]
+- Added installation instructions to `README.md` ([#303]), by [@localheinz]
 
 ### Changed
 
@@ -162,6 +163,7 @@ For a full diff see [`1091250...v1.0.0`][1091250...v1.0.0].
 [#285]: https://github.com/teapot-php/status-code/pull/285
 [#286]: https://github.com/teapot-php/status-code/pull/286
 [#302]: https://github.com/teapot-php/status-code/pull/302
+[#303]: https://github.com/teapot-php/status-code/pull/303
 
 [@holtkamp]: https://github.com/holtkamp
 [@jtheuerkauf]: https://github.com/jtheuerkauf
