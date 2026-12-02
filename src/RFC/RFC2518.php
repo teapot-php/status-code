@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2518 extends IETF, ProposedStandard
+interface RFC2518 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * This code indicates that the server has received and is processing the

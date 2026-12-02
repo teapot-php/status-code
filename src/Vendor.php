@@ -51,6 +51,11 @@ use Teapot\StatusCode\Vendor\Twitter;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface Vendor extends Apache, CloudFlare, Microsoft, Nginx, Twitter
+interface Vendor extends
+    Apache,
+    CloudFlare,
+    Microsoft,
+    Nginx,
+    Twitter
 {
 }

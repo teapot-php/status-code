@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2616 extends DraftStandard, IETF
+interface RFC2616 extends
+    DraftStandard,
+    IETF
 {
     /**
      * This means that the server has received the request headers, and that

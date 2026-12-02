@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7538 extends IETF, ProposedStandard
+interface RFC7538 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The 308 (Permanent Redirect) status code indicates that the target

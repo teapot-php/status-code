@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7235 extends IETF, ProposedStandard
+interface RFC7235 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The 401 (Unauthorized) status code indicates that the request has not

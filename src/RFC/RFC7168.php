@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7168 extends IETF, Informational
+interface RFC7168 extends
+    IETF,
+    Informational
 {
     /**
      * A BREW request to the "/" URI, as defined in Section 2.1.1, will

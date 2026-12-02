@@ -48,7 +48,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface PEP extends Expired, IETF
+interface PEP extends
+    Expired,
+    IETF
 {
     /**
      * The policy for accessing the resource has not been met in the request.

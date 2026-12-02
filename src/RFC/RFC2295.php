@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2295 extends Experimental, IETF
+interface RFC2295 extends
+    Experimental,
+    IETF
 {
     /**
      * Transparent content negotiation for the request results in a circular

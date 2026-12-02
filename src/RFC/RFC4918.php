@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC4918 extends IETF, ProposedStandard
+interface RFC4918 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The message body that follows is an XML message and can contain a

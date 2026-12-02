@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\Legacy;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2774 extends Experimental, Legacy
+interface RFC2774 extends
+    Experimental,
+    Legacy
 {
     /**
      * The policy for accessing the resource has not been met in the

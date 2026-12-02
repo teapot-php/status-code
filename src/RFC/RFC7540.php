@@ -48,7 +48,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC7540 extends IETF, ProposedStandard
+interface RFC7540 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The 421 (Misdirected Request) status code indicates that the request was

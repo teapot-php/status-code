@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC3648 extends IETF, ProposedStandard
+interface RFC3648 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * Unordered Collection (Internet draft).

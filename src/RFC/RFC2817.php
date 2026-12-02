@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2817 extends IETF, ProposedStandard
+interface RFC2817 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The Upgrade response header field advertises possible protocol upgrades

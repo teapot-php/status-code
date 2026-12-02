@@ -46,7 +46,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC6585 extends IETF, ProposedStandard
+interface RFC6585 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The origin server requires the request to be conditional. Its typical

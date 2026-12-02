@@ -48,7 +48,9 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  *
  * @see https://github.com/teapot-php/status-code
  */
-interface RFC2326 extends IETF, ProposedStandard
+interface RFC2326 extends
+    IETF,
+    ProposedStandard
 {
     /**
      * The recipient of the request does not support one or more parameters
