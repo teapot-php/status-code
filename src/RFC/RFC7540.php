@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for HTTP2. These codes
  * are represented as an interface so that developers may implement it and then
@@ -24,9 +26,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF;
-
 /**
  * Interface representing extended HTTP status codes for HTTP2. These codes
  * are represented as an interface so that developers may implement it and then
@@ -49,8 +48,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC7540 extends
-    IETF,
-    ProposedStandard
+    Status\ProposedStandard,
+    Stream\IETF
 {
     /**
      * The 421 (Misdirected Request) status code indicates that the request was

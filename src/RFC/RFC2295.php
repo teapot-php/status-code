@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RFC2295. These codes
  * are represented as an interface so that developers may implement it and then
@@ -24,9 +26,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Experimental;
-use Teapot\StatusCode\RFC\Stream\IETF;
-
 /**
  * Interface representing extended HTTP status codes for RFC2295. These codes
  * are represented as an interface so that developers may implement it and then
@@ -47,8 +46,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC2295 extends
-    Experimental,
-    IETF
+    Status\Experimental,
+    Stream\IETF
 {
     /**
      * Transparent content negotiation for the request results in a circular

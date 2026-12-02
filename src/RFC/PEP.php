@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for PEP
  * (Protocol Extension Protocol: http://www.w3.org/TR/WD-http-pep). These codes
@@ -25,9 +27,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Expired;
-use Teapot\StatusCode\RFC\Stream\IETF;
-
 /**
  * Interface representing extended HTTP status codes for PEP
  * (Protocol Extension Protocol: http://www.w3.org/TR/WD-http-pep). These codes
@@ -49,8 +48,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface PEP extends
-    Expired,
-    IETF
+    Status\Expired,
+    Stream\IETF
 {
     /**
      * The policy for accessing the resource has not been met in the request.

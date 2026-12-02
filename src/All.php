@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for Web servers. These
  * codes are represented as an interface so that developers may implement it and
@@ -24,11 +26,6 @@
 
 namespace Teapot\StatusCode;
 
-use Teapot\StatusCode\RFC\PEP;
-use Teapot\StatusCode\RFC\RFC2295;
-use Teapot\StatusCode\RFC\RFC2326;
-use Teapot\StatusCode\RFC\RFC3229;
-
 /**
  * Interface representing extended HTTP status codes for Web servers. These
  * codes are represented as an interface so that developers may implement it and
@@ -50,10 +47,10 @@ use Teapot\StatusCode\RFC\RFC3229;
  */
 interface All extends
     Http,
-    PEP,
-    RFC2295,
-    RFC2326,
-    RFC3229,
+    RFC\PEP,
+    RFC\RFC2295,
+    RFC\RFC2326,
+    RFC\RFC3229,
     Vendor,
     WebDAV
 {

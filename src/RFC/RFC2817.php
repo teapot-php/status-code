@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RFC2817. These codes
  * are represented as an interface so that developers may implement it and then
@@ -24,9 +26,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF;
-
 /**
  * Interface representing extended HTTP status codes for RFC2817. These codes
  * are represented as an interface so that developers may implement it and then
@@ -47,8 +46,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC2817 extends
-    IETF,
-    ProposedStandard
+    Status\ProposedStandard,
+    Stream\IETF
 {
     /**
      * The Upgrade response header field advertises possible protocol upgrades

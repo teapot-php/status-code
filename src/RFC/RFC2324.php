@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RFC2324. These codes
  * are represented as an interface so that developers may implement it and then
@@ -24,9 +26,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\Informational;
-use Teapot\StatusCode\RFC\Stream\Legacy;
-
 /**
  * Interface representing extended HTTP status codes for RFC2324. These codes
  * are represented as an interface so that developers may implement it and then
@@ -47,8 +46,8 @@ use Teapot\StatusCode\RFC\Stream\Legacy;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC2324 extends
-    Informational,
-    Legacy
+    Status\Informational,
+    Stream\Legacy
 {
     /**
      * The HTCPCP server is a teapot; the resulting entity may be short and

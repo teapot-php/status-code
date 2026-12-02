@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /**
  * Interface representing extended HTTP status codes for RTSP
  * (Real Time Streaming Protocol), as listed in RFC2326. These codes are
@@ -25,9 +27,6 @@
 
 namespace Teapot\StatusCode\RFC;
 
-use Teapot\StatusCode\RFC\Status\ProposedStandard;
-use Teapot\StatusCode\RFC\Stream\IETF;
-
 /**
  * Interface representing extended HTTP status codes for RTSP
  * (Real Time Streaming Protocol), as listed in RFC2326. These codes are
@@ -49,8 +48,8 @@ use Teapot\StatusCode\RFC\Stream\IETF;
  * @see https://github.com/teapot-php/status-code
  */
 interface RFC2326 extends
-    IETF,
-    ProposedStandard
+    Status\ProposedStandard,
+    Stream\IETF
 {
     /**
      * The recipient of the request does not support one or more parameters

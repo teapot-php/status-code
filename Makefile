@@ -1,5 +1,5 @@
 .PHONY: it
-it: coding-standards static-code-analysis ## Runs the coding-standards and static-code-analysis targets
+it: refactoring coding-standards static-code-analysis ## Runs the refactoring, coding-standards, and static-code-analysis targets
 
 .PHONY: coding-standards
 coding-standards: vendor ## Normalizes composer.json with ergebnis/composer-normalize and fixes code style issues with friendsofphp/php-cs-fixer
@@ -9,6 +9,10 @@ coding-standards: vendor ## Normalizes composer.json with ergebnis/composer-norm
 .PHONY: help
 help: ## Displays this list of targets with descriptions
 	@grep -E '^[a-zA-Z0-9_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[32m%-30s\033[0m %s\n", $$1, $$2}'
+
+.PHONY: refactoring
+refactoring: vendor ## Runs automated refactoring with rector/rector
+	vendor/bin/rector --config=rector.php
 
 .PHONY: static-code-analysis
 static-code-analysis: vendor ## Runs a static code analysis with phpstan/phpstan

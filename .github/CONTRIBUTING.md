@@ -20,6 +20,18 @@ make coding-standards
 
 to automatically fix coding standard violations.
 
+## Refactoring
+
+We use [`rector/rector`](https://github.com/rectorphp/rector) to automatically refactor code.
+
+Run
+
+```sh
+make refactoring
+```
+
+to automatically refactor code.
+
 ## Static Code Analysis
 
 We use [`phpstan/phpstan`](https://github.com/phpstan/phpstan) to statically analyze the code.
@@ -52,7 +64,7 @@ Run
 make
 ```
 
-to automatically enforce coding standards and run a static code analysis!
+to automatically refactor code, enforce coding standards, and run a static code analysis!
 
 
 ## Help
